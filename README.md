@@ -26,7 +26,7 @@
 - Business Intelligence
 
 ### Connect With Me
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
+- GitHub: [https://github.com/Shalini-Kothapalli]
+- LinkedIn: [www.linkedin.com/in/shalini-kothapalli]
 
 ✨ Always learning, building and improving!
