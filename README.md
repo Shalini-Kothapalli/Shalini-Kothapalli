@@ -27,6 +27,6 @@
 
 ### Connect With Me
 - GitHub: [https://github.com/Shalini-Kothapalli]
-- LinkedIn: [linkedin.com/in/shalini-kothapalli]
+- LinkedIn: [www.linkedin.com/in/shalini-kothapalli]
 
 ✨ Always learning, building and improving!
